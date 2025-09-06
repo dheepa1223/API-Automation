@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="com.omrbranch.pages.CategoryCreateOrderPage">
+        <methods>
+          <include name="getCartItems"/>
+          <include name="setAddress"/>
+          <include name="createOrderDetails"/>
+          <include name="addUserAddressDetails"/>
+        </methods>
+      </class> <!-- com.omrbranch.pages.CategoryCreateOrderPage -->
+      <class name="com.omrbranch.pages.CancelOrderPage">
+        <methods>
+          <include name="cancelOrder"/>
+        </methods>
+      </class> <!-- com.omrbranch.pages.CancelOrderPage -->
+      <class name="com.omrbranch.pages.SearchCreateOrderPage">
+        <methods>
+          <include name="setAddress"/>
+          <include name="addToCart"/>
+          <include name="getSearchResult"/>
+          <include name="getCartItems"/>
+          <include name="addUserAddressDetails"/>
+          <include name="createOrderDetails"/>
+        </methods>
+      </class> <!-- com.omrbranch.pages.SearchCreateOrderPage -->
+      <class name="com.omrbranch.pages.AddFavouritesPage">
+        <methods>
+          <include name="manageUserFavourite"/>
+        </methods>
+      </class> <!-- com.omrbranch.pages.AddFavouritesPage -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
